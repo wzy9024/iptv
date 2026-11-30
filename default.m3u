@@ -338,7 +338,7 @@ http://ott.mobaibox.com/PLTV/4/224/3221228463/index.m3u8
 #EXTINF:-1 group-title="少儿频道",奥特曼
 http://ott.mobaibox.com/PLTV/1/224/3221228456/index.m3u8
 #EXTINF:-1 group-title="少儿频道",熊出没
-http://zv6.ott.mobaibox.com:6060/gitv/live1/GITV-JS-7/GITV-JS-7
+http://ott.mobaibox.com/PLTV/1/224/3221228441/index.m3u8
 #EXTINF:-1 group-title="少儿频道",超级飞侠
 http://ott.mobaibox.com/PLTV/1/224/3221228539/index.m3u8
 #EXTINF:-1 group-title="少儿频道",玩具凯利
