@@ -249,25 +249,29 @@ http://ott.mobaibox.com/PLTV/3/224/3221228706/index.m3u8
 http://ott.mobaibox.com/PLTV/4/224/3221228900/index.m3u8
 #EXTINF:-1 group-title="地方卫视" tvg-logo="https://raw.githubusercontent.com/wzy9024/jsyd-iptv/main/logo/四川卫视4K.png",四川卫视
 http://ott.mobaibox.com/PLTV/4/224/3221228877/index.m3u8
-
-#EXTINF:-1 group-title="地方卫视",重庆卫视
-http://ott.mobaibox.com/PLTV/3/224/3221229016/index.m3u8
 #EXTINF:-1 group-title="地方卫视",天津卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8
+http://122.97.211.133:8112/JSBC_iptv/C10000480@JSBC
+#EXTINF:-1 group-title="地方卫视",辽宁卫视
+http://122.97.211.133:8112/JSBC_iptv/C10000481@JSBC
+#EXTINF:-1 group-title="地方卫视",江西卫视
+http://122.97.211.133:8112/JSBC_iptv/C10000482@JSBC
+#EXTINF:-1 group-title="地方卫视",重庆卫视
+http://122.97.211.133:8112/JSBC_iptv/C10000483@JSBC
+#EXTINF:-1 group-title="地方卫视",贵州卫视
+http://122.97.211.133:8112/JSBC_iptv/C10000484@JSBC
+
 #EXTINF:-1 group-title="地方卫视",安徽卫视
 http://ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8
 #EXTINF:-1 group-title="地方卫视",河北卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8
-#EXTINF:-1 group-title="地方卫视",辽宁卫视
-http://ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8
+
 #EXTINF:-1 group-title="地方卫视",吉林卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8
 #EXTINF:-1 group-title="地方卫视",东南卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228972/index.m3u8
 #EXTINF:-1 group-title="地方卫视",厦门卫视
 http://ott.mobaibox.com/PLTV/4/224/3221226996/index.m3u8
-#EXTINF:-1 group-title="地方卫视",江西卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8
+
 #EXTINF:-1 group-title="地方卫视",河南卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8
 #EXTINF:-1 group-title="地方卫视",梨园频道
@@ -280,8 +284,7 @@ http://112.86.202.37:8112/JSBC_iptv/C10000237@JSBC
 http://ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8
 #EXTINF:-1 group-title="地方卫视",海南卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228946/index.m3u8
-#EXTINF:-1 group-title="地方卫视",贵州卫视
-http://ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8
+
 #EXTINF:-1 group-title="地方卫视",云南卫视
 http://ott.mobaibox.com/PLTV/3/224/3221228966/index.m3u8
 #EXTINF:-1 group-title="地方卫视",甘肃卫视
